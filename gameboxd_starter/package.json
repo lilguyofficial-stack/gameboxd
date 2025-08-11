@@ -1,0 +1,21 @@
+{
+  "name": "gameboxd",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint || true",
+    "test": "echo \"no tests\""
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "@supabase/supabase-js": "2.31.0",
+    "lucide-react": "0.258.0",
+    "framer-motion": "10.12.6",
+    "next-seo": "6.0.0"
+  }
+}
